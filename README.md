@@ -11,4 +11,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/IbrA-kml/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
+## Array
+|  |
+| ------- |
+| [0046-permutations](https://github.com/IbrA-kml/LeetCode-Solutions/tree/master/0046-permutations) |
+## Backtracking
+|  |
+| ------- |
+| [0046-permutations](https://github.com/IbrA-kml/LeetCode-Solutions/tree/master/0046-permutations) |
 <!---LeetCode Topics End-->
